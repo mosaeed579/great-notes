@@ -1,0 +1,521 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="808" viewBox="0 0 1080 808">
+<defs>
+    <clipPath id="tile"><rect x="18" y="18" width="72" height="72" rx="18"/></clipPath>
+    <clipPath id="circle"><circle cx="54" cy="54" r="36"/></clipPath>
+</defs>
+<rect width="1080" height="808" fill="#f1eff4"/>
+<g font-family="DejaVu Sans" fill="#292247">
+ <text x="42" y="75" font-size="37" font-weight="bold">Great Notes</text>
+ <text x="1038" y="73" text-anchor="end" font-size="28" font-weight="bold">ألوان الأيقونة</text>
+</g>
+<g transform="translate(42,110)" font-family="DejaVu Sans">
+   <rect width="320" height="306" rx="24" fill="#FCFBFD" stroke="#DDD8E3"/>
+   <rect x="24" y="32" width="184" height="184" rx="46" fill="#292247" opacity=".08"/>
+   <g transform="translate(-22.0,-18.0) scale(2.5555555555555554)" clip-path="url(#tile)"><defs>
+ <radialGradient id="violet-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#433d5d"/><stop offset=".53" stop-color="#292247"/><stop offset="1" stop-color="#1e1934"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#violet-bg)"/>
+ <defs>
+ <linearGradient id="violet-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#e9e1ff"/><stop offset=".43" stop-color="#DCD0FF"/><stop offset="1" stop-color="#c5b9e7"/>
+ </linearGradient>
+ <linearGradient id="violet-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a69cc8"/><stop offset="1" stop-color="#c5b9e7"/>
+ </linearGradient>
+ <filter id="violet-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#847ba5" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#violet-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#violet-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#violet-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#violet-ink)"/>
+ </g>
+   <rect x="228" y="29" width="64" height="64" rx="15" fill="#e8e4ed"/>
+   <g transform="translate(230.0,31.0) scale(0.5555555555555556)" clip-path="url(#tile)"><defs>
+ <radialGradient id="violet-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#433d5d"/><stop offset=".53" stop-color="#292247"/><stop offset="1" stop-color="#1e1934"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#violet-bg)"/>
+ <defs>
+ <linearGradient id="violet-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#e9e1ff"/><stop offset=".43" stop-color="#DCD0FF"/><stop offset="1" stop-color="#c5b9e7"/>
+ </linearGradient>
+ <linearGradient id="violet-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a69cc8"/><stop offset="1" stop-color="#c5b9e7"/>
+ </linearGradient>
+ <filter id="violet-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#847ba5" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#violet-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#violet-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#violet-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#violet-ink)"/>
+ </g>
+   <rect x="228" y="114" width="64" height="64" rx="15" fill="#24212c"/>
+   <g transform="translate(230.0,116.0) scale(0.5555555555555556)" clip-path="url(#circle)"><defs>
+ <radialGradient id="violet-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#433d5d"/><stop offset=".53" stop-color="#292247"/><stop offset="1" stop-color="#1e1934"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#violet-bg)"/>
+ <defs>
+ <linearGradient id="violet-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#e9e1ff"/><stop offset=".43" stop-color="#DCD0FF"/><stop offset="1" stop-color="#c5b9e7"/>
+ </linearGradient>
+ <linearGradient id="violet-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a69cc8"/><stop offset="1" stop-color="#c5b9e7"/>
+ </linearGradient>
+ <filter id="violet-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#847ba5" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#violet-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#violet-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#violet-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#violet-ink)"/>
+ </g>
+   <text x="160" y="263" font-size="22" font-weight="bold" text-anchor="middle" fill="#292247">بنفسجي</text>
+</g>
+<g transform="translate(380,110)" font-family="DejaVu Sans">
+   <rect width="320" height="306" rx="24" fill="#FCFBFD" stroke="#DDD8E3"/>
+   <rect x="24" y="32" width="184" height="184" rx="46" fill="#292247" opacity=".08"/>
+   <g transform="translate(-22.0,-18.0) scale(2.5555555555555554)" clip-path="url(#tile)"><defs>
+ <radialGradient id="teal-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#30494d"/><stop offset=".53" stop-color="#143035"/><stop offset="1" stop-color="#0f2327"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#teal-bg)"/>
+ <defs>
+ <linearGradient id="teal-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#ebf9f1"/><stop offset=".43" stop-color="#DFF5E9"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <linearGradient id="teal-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a2bab3"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <filter id="teal-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#6b8582" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#teal-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#teal-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#teal-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#teal-ink)"/>
+ </g>
+   <rect x="228" y="29" width="64" height="64" rx="15" fill="#e8e4ed"/>
+   <g transform="translate(230.0,31.0) scale(0.5555555555555556)" clip-path="url(#tile)"><defs>
+ <radialGradient id="teal-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#30494d"/><stop offset=".53" stop-color="#143035"/><stop offset="1" stop-color="#0f2327"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#teal-bg)"/>
+ <defs>
+ <linearGradient id="teal-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#ebf9f1"/><stop offset=".43" stop-color="#DFF5E9"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <linearGradient id="teal-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a2bab3"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <filter id="teal-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#6b8582" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#teal-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#teal-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#teal-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#teal-ink)"/>
+ </g>
+   <rect x="228" y="114" width="64" height="64" rx="15" fill="#24212c"/>
+   <g transform="translate(230.0,116.0) scale(0.5555555555555556)" clip-path="url(#circle)"><defs>
+ <radialGradient id="teal-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#30494d"/><stop offset=".53" stop-color="#143035"/><stop offset="1" stop-color="#0f2327"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#teal-bg)"/>
+ <defs>
+ <linearGradient id="teal-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#ebf9f1"/><stop offset=".43" stop-color="#DFF5E9"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <linearGradient id="teal-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a2bab3"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <filter id="teal-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#6b8582" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#teal-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#teal-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#teal-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#teal-ink)"/>
+ </g>
+   <text x="160" y="263" font-size="22" font-weight="bold" text-anchor="middle" fill="#292247">بترولي</text>
+</g>
+<g transform="translate(718,110)" font-family="DejaVu Sans">
+   <rect width="320" height="306" rx="24" fill="#FCFBFD" stroke="#DDD8E3"/>
+   <rect x="24" y="32" width="184" height="184" rx="46" fill="#292247" opacity=".08"/>
+   <g transform="translate(-22.0,-18.0) scale(2.5555555555555554)" clip-path="url(#tile)"><defs>
+ <radialGradient id="blue-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#344575"/><stop offset=".53" stop-color="#182C62"/><stop offset="1" stop-color="#122048"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#blue-bg)"/>
+ <defs>
+ <linearGradient id="blue-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#f6f9ff"/><stop offset=".43" stop-color="#F1F5FF"/><stop offset="1" stop-color="#d5dbeb"/>
+ </linearGradient>
+ <linearGradient id="blue-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#b0b9d0"/><stop offset="1" stop-color="#d5dbeb"/>
+ </linearGradient>
+ <filter id="blue-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#7582a6" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#blue-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#blue-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#blue-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#blue-ink)"/>
+ </g>
+   <rect x="228" y="29" width="64" height="64" rx="15" fill="#e8e4ed"/>
+   <g transform="translate(230.0,31.0) scale(0.5555555555555556)" clip-path="url(#tile)"><defs>
+ <radialGradient id="blue-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#344575"/><stop offset=".53" stop-color="#182C62"/><stop offset="1" stop-color="#122048"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#blue-bg)"/>
+ <defs>
+ <linearGradient id="blue-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#f6f9ff"/><stop offset=".43" stop-color="#F1F5FF"/><stop offset="1" stop-color="#d5dbeb"/>
+ </linearGradient>
+ <linearGradient id="blue-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#b0b9d0"/><stop offset="1" stop-color="#d5dbeb"/>
+ </linearGradient>
+ <filter id="blue-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#7582a6" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#blue-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#blue-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#blue-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#blue-ink)"/>
+ </g>
+   <rect x="228" y="114" width="64" height="64" rx="15" fill="#24212c"/>
+   <g transform="translate(230.0,116.0) scale(0.5555555555555556)" clip-path="url(#circle)"><defs>
+ <radialGradient id="blue-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#344575"/><stop offset=".53" stop-color="#182C62"/><stop offset="1" stop-color="#122048"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#blue-bg)"/>
+ <defs>
+ <linearGradient id="blue-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#f6f9ff"/><stop offset=".43" stop-color="#F1F5FF"/><stop offset="1" stop-color="#d5dbeb"/>
+ </linearGradient>
+ <linearGradient id="blue-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#b0b9d0"/><stop offset="1" stop-color="#d5dbeb"/>
+ </linearGradient>
+ <filter id="blue-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#7582a6" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#blue-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#blue-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#blue-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#blue-ink)"/>
+ </g>
+   <text x="160" y="263" font-size="22" font-weight="bold" text-anchor="middle" fill="#292247">أزرق</text>
+</g>
+<g transform="translate(42,436)" font-family="DejaVu Sans">
+   <rect width="320" height="306" rx="24" fill="#FCFBFD" stroke="#DDD8E3"/>
+   <rect x="24" y="32" width="184" height="184" rx="46" fill="#292247" opacity=".08"/>
+   <g transform="translate(-22.0,-18.0) scale(2.5555555555555554)" clip-path="url(#tile)"><defs>
+ <radialGradient id="clay-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#a75853"/><stop offset=".53" stop-color="#9B413C"/><stop offset="1" stop-color="#712f2c"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#clay-bg)"/>
+ <defs>
+ <linearGradient id="clay-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#fff7ea"/><stop offset=".43" stop-color="#FFF2DE"/><stop offset="1" stop-color="#f2dbc9"/>
+ </linearGradient>
+ <linearGradient id="clay-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#e1bdad"/><stop offset="1" stop-color="#f2dbc9"/>
+ </linearGradient>
+ <filter id="clay-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#c68d82" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#clay-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#clay-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#clay-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#clay-ink)"/>
+ </g>
+   <rect x="228" y="29" width="64" height="64" rx="15" fill="#e8e4ed"/>
+   <g transform="translate(230.0,31.0) scale(0.5555555555555556)" clip-path="url(#tile)"><defs>
+ <radialGradient id="clay-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#a75853"/><stop offset=".53" stop-color="#9B413C"/><stop offset="1" stop-color="#712f2c"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#clay-bg)"/>
+ <defs>
+ <linearGradient id="clay-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#fff7ea"/><stop offset=".43" stop-color="#FFF2DE"/><stop offset="1" stop-color="#f2dbc9"/>
+ </linearGradient>
+ <linearGradient id="clay-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#e1bdad"/><stop offset="1" stop-color="#f2dbc9"/>
+ </linearGradient>
+ <filter id="clay-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#c68d82" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#clay-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#clay-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#clay-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#clay-ink)"/>
+ </g>
+   <rect x="228" y="114" width="64" height="64" rx="15" fill="#24212c"/>
+   <g transform="translate(230.0,116.0) scale(0.5555555555555556)" clip-path="url(#circle)"><defs>
+ <radialGradient id="clay-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#a75853"/><stop offset=".53" stop-color="#9B413C"/><stop offset="1" stop-color="#712f2c"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#clay-bg)"/>
+ <defs>
+ <linearGradient id="clay-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#fff7ea"/><stop offset=".43" stop-color="#FFF2DE"/><stop offset="1" stop-color="#f2dbc9"/>
+ </linearGradient>
+ <linearGradient id="clay-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#e1bdad"/><stop offset="1" stop-color="#f2dbc9"/>
+ </linearGradient>
+ <filter id="clay-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#c68d82" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#clay-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#clay-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#clay-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#clay-ink)"/>
+ </g>
+   <text x="160" y="263" font-size="22" font-weight="bold" text-anchor="middle" fill="#292247">طوبي</text>
+</g>
+<g transform="translate(380,436)" font-family="DejaVu Sans">
+   <rect width="320" height="306" rx="24" fill="#FCFBFD" stroke="#DDD8E3"/>
+   <rect x="24" y="32" width="184" height="184" rx="46" fill="#292247" opacity=".08"/>
+   <g transform="translate(-22.0,-18.0) scale(2.5555555555555554)" clip-path="url(#tile)"><defs>
+ <radialGradient id="sand-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#f6dfb9"/><stop offset=".53" stop-color="#F4D9AB"/><stop offset="1" stop-color="#dec59c"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#sand-bg)"/>
+ <defs>
+ <linearGradient id="sand-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#43436a"/><stop offset=".43" stop-color="#292956"/><stop offset="1" stop-color="#434061"/>
+ </linearGradient>
+ <linearGradient id="sand-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#665e70"/><stop offset="1" stop-color="#434061"/>
+ </linearGradient>
+ <filter id="sand-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#9d8d86" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.23" filter="url(#sand-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#sand-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#sand-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#sand-ink)"/>
+ </g>
+   <rect x="228" y="29" width="64" height="64" rx="15" fill="#e8e4ed"/>
+   <g transform="translate(230.0,31.0) scale(0.5555555555555556)" clip-path="url(#tile)"><defs>
+ <radialGradient id="sand-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#f6dfb9"/><stop offset=".53" stop-color="#F4D9AB"/><stop offset="1" stop-color="#dec59c"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#sand-bg)"/>
+ <defs>
+ <linearGradient id="sand-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#43436a"/><stop offset=".43" stop-color="#292956"/><stop offset="1" stop-color="#434061"/>
+ </linearGradient>
+ <linearGradient id="sand-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#665e70"/><stop offset="1" stop-color="#434061"/>
+ </linearGradient>
+ <filter id="sand-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#9d8d86" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.23" filter="url(#sand-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#sand-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#sand-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#sand-ink)"/>
+ </g>
+   <rect x="228" y="114" width="64" height="64" rx="15" fill="#24212c"/>
+   <g transform="translate(230.0,116.0) scale(0.5555555555555556)" clip-path="url(#circle)"><defs>
+ <radialGradient id="sand-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#f6dfb9"/><stop offset=".53" stop-color="#F4D9AB"/><stop offset="1" stop-color="#dec59c"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#sand-bg)"/>
+ <defs>
+ <linearGradient id="sand-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#43436a"/><stop offset=".43" stop-color="#292956"/><stop offset="1" stop-color="#434061"/>
+ </linearGradient>
+ <linearGradient id="sand-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#665e70"/><stop offset="1" stop-color="#434061"/>
+ </linearGradient>
+ <filter id="sand-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#9d8d86" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.23" filter="url(#sand-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#sand-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#sand-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#sand-ink)"/>
+ </g>
+   <text x="160" y="263" font-size="22" font-weight="bold" text-anchor="middle" fill="#292247">رملي</text>
+</g>
+<g transform="translate(718,436)" font-family="DejaVu Sans">
+   <rect width="320" height="306" rx="24" fill="#FCFBFD" stroke="#DDD8E3"/>
+   <rect x="24" y="32" width="184" height="184" rx="46" fill="#292247" opacity=".08"/>
+   <g transform="translate(-22.0,-18.0) scale(2.5555555555555554)" clip-path="url(#tile)"><defs>
+ <radialGradient id="olive-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#3a5449"/><stop offset=".53" stop-color="#1F3D30"/><stop offset="1" stop-color="#172d23"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#olive-bg)"/>
+ <defs>
+ <linearGradient id="olive-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#e8f8cb"/><stop offset=".43" stop-color="#DBF4AC"/><stop offset="1" stop-color="#c3dc9c"/>
+ </linearGradient>
+ <linearGradient id="olive-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a3bd87"/><stop offset="1" stop-color="#c3dc9c"/>
+ </linearGradient>
+ <filter id="olive-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#708c65" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#olive-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#olive-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#olive-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#olive-ink)"/>
+ </g>
+   <rect x="228" y="29" width="64" height="64" rx="15" fill="#e8e4ed"/>
+   <g transform="translate(230.0,31.0) scale(0.5555555555555556)" clip-path="url(#tile)"><defs>
+ <radialGradient id="olive-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#3a5449"/><stop offset=".53" stop-color="#1F3D30"/><stop offset="1" stop-color="#172d23"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#olive-bg)"/>
+ <defs>
+ <linearGradient id="olive-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#e8f8cb"/><stop offset=".43" stop-color="#DBF4AC"/><stop offset="1" stop-color="#c3dc9c"/>
+ </linearGradient>
+ <linearGradient id="olive-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a3bd87"/><stop offset="1" stop-color="#c3dc9c"/>
+ </linearGradient>
+ <filter id="olive-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#708c65" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#olive-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#olive-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#olive-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#olive-ink)"/>
+ </g>
+   <rect x="228" y="114" width="64" height="64" rx="15" fill="#24212c"/>
+   <g transform="translate(230.0,116.0) scale(0.5555555555555556)" clip-path="url(#circle)"><defs>
+ <radialGradient id="olive-bg" cx=".19" cy=".12" r=".98">
+  <stop stop-color="#3a5449"/><stop offset=".53" stop-color="#1F3D30"/><stop offset="1" stop-color="#172d23"/>
+ </radialGradient>
+ </defs>
+ <rect width="108" height="108" fill="url(#olive-bg)"/>
+ <defs>
+ <linearGradient id="olive-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#e8f8cb"/><stop offset=".43" stop-color="#DBF4AC"/><stop offset="1" stop-color="#c3dc9c"/>
+ </linearGradient>
+ <linearGradient id="olive-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a3bd87"/><stop offset="1" stop-color="#c3dc9c"/>
+ </linearGradient>
+ <filter id="olive-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#708c65" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#olive-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#olive-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#olive-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#olive-ink)"/>
+ </g>
+   <text x="160" y="263" font-size="22" font-weight="bold" text-anchor="middle" fill="#292247">زيتوني</text>
+</g>
+</svg>

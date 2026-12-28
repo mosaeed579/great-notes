@@ -1,0 +1,11 @@
+/build/
+/local.properties
+/.idea/
+**/__pycache__/
+*.class
+*.apk
+*.aab
+*.p12
+*.jks
+*.keystore
+.env

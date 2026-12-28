@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 108 108">
+<defs>
+ <linearGradient id="teal-ink" x2=".48" y2="1" gradientUnits="objectBoundingBox">
+  <stop stop-color="#ebf9f1"/><stop offset=".43" stop-color="#DFF5E9"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <linearGradient id="teal-fold" x1=".4" y1="0" x2=".6" y2="1">
+  <stop stop-color="#a2bab3"/><stop offset="1" stop-color="#c5dbd2"/>
+ </linearGradient>
+ <filter id="teal-shadow" x="-35%" y="-30%" width="170%" height="170%">
+  <feGaussianBlur stdDeviation="1.45"/>
+ </filter>
+ </defs>
+ <path d="M26,36H82 M26,41.6H82 M26,47.2H82 M26,52.8H82 M26,58.4H82 M26,64H82" stroke="#6b8582" stroke-width=".52" stroke-linecap="round"/>
+ <g transform="translate(.28,1.25)" fill="#07060e" opacity="0.58" filter="url(#teal-shadow)">
+  <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="#07060e" stroke-width="9.05" stroke-linecap="round"/>
+  <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z"/>
+ </g>
+ <path d="M69.0,39.5C64.4,34.9 59.0,32.8 53.5,32.8C42.6,32.8 34.3,41.5 34.3,52.9C34.3,64.2 42.8,73.1 53.9,73.1C64.9,73.1 72.7,65.0 72.7,56.8" fill="none" stroke="url(#teal-ink)" stroke-width="9.05" stroke-linecap="round"/>
+ <path d="M66.8,59H70.8C73.6,59 75.7,61.0 75.5,63.8C74.8,65.3 73.6,66.9 72.6,68.0L66.4,63.1C67.0,62.0 67.5,60.5 67.6,59Z" fill="url(#teal-fold)"/>
+ <path d="M56.6,50.4H72.0C75.2,50.4 77.5,53.2 77.5,56.2C77.5,58.3 76.9,61.0 75.5,63.8C75.7,61.0 73.6,59.0 70.8,59.0H56.6C54.1,59.0 52.3,57.1 52.3,54.7C52.3,52.3 54.1,50.4 56.6,50.4Z" fill="url(#teal-ink)"/>
+ </svg>
